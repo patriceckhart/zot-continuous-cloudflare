@@ -1,8 +1,8 @@
 # Cloudflare Containers run linux/amd64 images.
 FROM --platform=linux/amd64 node:24-bookworm-slim
 
-ARG ZOT_VERSION=0.4.37
-ARG ZOT_ARCHIVE_SHA256=d9d078df3fb28fc58716aa55c6d6220154ec3e6c7a7ca661c578e433be9f6aa4
+ARG ZOT_VERSION=0.5.5
+ARG ZOT_ARCHIVE_SHA256=8cf8162b22f5b75f7210dd3e0c664d71925af04fe34c5b20fbbb5bc6e77a13c6
 
 RUN apt-get update \
   && apt-get install -y --no-install-recommends ca-certificates curl git \
